@@ -108,7 +108,7 @@ The [examples](examples/README.md) folder contains tutorial `.bestfit` projects 
 
 ## Publications
 
-- [2026 - Improving Bulletin 17C using the Generalized Method of Moments](https://essopenarchive.org/doi/full/10.22541/essoar.15005816/v1)
+- [2026 - Extending Bulletin 17C Using the Generalized Method of Moments](https://doi.org/10.1029/2026WR044943) (Water Resources Research; [Blakely Mountain Dam example](examples/4-univariate-distribution-analysis/2-bulletin-17C-analysis/2-information-expansion/blakely-mountain-dam-b17c.md))
 - [2026 - Nonstationary Flood Frequency Analysis for Urban Watersheds Using Open-Source Bayesian Software: Contrasting Case Studies from Texas](https://www.mdpi.com/2073-4441/18/5/636)
 - [2024 - Nonstationary Flood Frequency Analysis with RMC-BestFit](https://www.researchgate.net/publication/386078504)
 - [2023 - Moving Beyond Bulletin 17C with Bayesian Flow Frequency Analysis](https://www.researchgate.net/publication/370833315)
