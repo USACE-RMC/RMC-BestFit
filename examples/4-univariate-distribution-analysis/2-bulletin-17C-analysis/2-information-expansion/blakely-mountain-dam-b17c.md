@@ -1,5 +1,7 @@
 # Blakely Mountain Dam: one-day inflows and information expansion
 
+For the published GMM methodology and Blakely Mountain Dam case study, see Smith et al. (2026), [Extending Bulletin 17C Using the Generalized Method of Moments](https://doi.org/10.1029/2026WR044943), *Water Resources Research*. The paper identifies the [RMC-BestFit 2.0.1 archive](https://doi.org/10.5281/zenodo.23244184) as the source for its input files and analysis scripts.
+
 This tutorial covers both [the imperial project](blakely-mountain-dam-b17c.bestfit) and [the metric Case Study project](Case%20Study/blakely-mountain-dam-b17c-metric.bestfit). Open a working copy. The target variable is annual maximum **one-day inflow**: cfs in the first project and m³/s in the second. Do not substitute a three-day volume-frequency curve from the study report.
 
 The computed curve comes from BestFit's Generalized Method of Moments (GMM) LP3 fit. Uncertainty is represented by a frequentist parameter ensemble or bootstrap. These are **confidence limits**, not Bayesian credible limits. Shared storage names such as BayesianAnalysis or ModeCurve do not change that interpretation. Some saved GMM reports also retain the legacy label “Credible Interval”; for these frequentist results, read it as the stated confidence level. This tutorial does not claim that BestFit ran the USGS Expected Moments Algorithm (EMA).
